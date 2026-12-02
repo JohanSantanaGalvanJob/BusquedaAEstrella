@@ -180,7 +180,7 @@ Camera:
   near clip plane: 0.3
   far clip plane: 1000
   field of view: 60
-  orthographic: 0
+  orthographic: 1
   orthographic size: 5
   m_Depth: -1
   m_CullingMask:
@@ -461,11 +461,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2682f560f618e9d44ae74cadd505d5d5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PerlinNoise
-  cube: {fileID: 3144580034544990116, guid: f0fee3fb54745c14389db07dd81c8f15, type: 3}
-  width: 20
-  height: 2
-  large: 20
-  detail: 30
+  width: 21
+  wall: {fileID: 3144580034544990116, guid: f0fee3fb54745c14389db07dd81c8f15, type: 3}
+  height: 21
+  maxWallHeight: 5
+  detail: 4
   seed: 0
 --- !u!4 &1581302331
 Transform:
